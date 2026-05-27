@@ -1,0 +1,14 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.example.nandos_mobile",
+            "sha256_cert_fingerprints": [
+                "A4:C4:22:49:F4:DA:90:F3:0B:C1:F9:0F:6E:07:45:ED:C7:FC:C8:29:93:85:AE:2C:F4:13:70:B9:E4:0A:E7:17"
+            ]
+        }
+    }
+]
